@@ -1,0 +1,78 @@
+2026-03-21 00:12:54,085 INFO o.s.b.StartupInfoLogger [main] Starting SpringBootDemoApplication using Java 17.0.18 on DESKTOP-SU5532O with PID 20332 (D:\project\springboot\spring-batch\build\classes\java\main started by hasee in D:\project\springboot\spring-batch)
+2026-03-21 00:12:54,088 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2026-03-21 00:12:54,570 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-21 00:12:54,613 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 35 ms. Found 1 JPA repository interfaces.
+2026-03-21 00:12:55,127 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port(s): 8181 (http)
+2026-03-21 00:12:55,133 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8181"]
+2026-03-21 00:12:55,136 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2026-03-21 00:12:55,136 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-21 00:12:55,264 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2026-03-21 00:12:55,264 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1136 ms
+2026-03-21 00:12:55,350 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2026-03-21 00:12:55,437 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2026-03-21 00:12:55,615 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-21 00:12:55,658 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-21 00:12:55,788 INFO o.h.a.c.r.j.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-21 00:12:55,879 INFO o.h.d.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.MariaDB53Dialect
+2026-03-21 00:12:56,323 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-21 00:12:56,331 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-21 00:12:56,608 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-21 00:12:56,687 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter [main] ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-03-21 00:12:56,754 DEBUG o.s.w.s.h.AbstractHandlerMethodMapping [main] 4 mappings in 'requestMappingHandlerMapping'
+2026-03-21 00:12:56,769 DEBUG o.s.w.s.h.SimpleUrlHandlerMapping [main] Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-21 00:12:56,776 DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver [main] ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-03-21 00:12:56,798 WARN o.s.b.a.b.JpaBatchConfigurer [main] JPA does not support custom isolation levels, so locks may not be taken when launching Jobs. To silence this warning, set 'spring.batch.jdbc.isolation-level-for-create' to 'default'.
+2026-03-21 00:12:56,803 INFO o.s.b.c.r.s.JobRepositoryFactoryBean [main] No database type set, using meta data indicating: MYSQL
+2026-03-21 00:12:56,814 DEBUG o.s.t.i.NameMatchTransactionAttributeSource [main] Adding transactional method [*] with attribute [PROPAGATION_REQUIRED,ISOLATION_DEFAULT]
+2026-03-21 00:12:56,815 DEBUG o.s.t.i.NameMatchTransactionAttributeSource [main] Adding transactional method [create*] with attribute [PROPAGATION_REQUIRES_NEW,ISOLATION_DEFAULT]
+2026-03-21 00:12:56,815 DEBUG o.s.t.i.NameMatchTransactionAttributeSource [main] Adding transactional method [getLastJobExecution*] with attribute [PROPAGATION_REQUIRES_NEW,ISOLATION_DEFAULT]
+2026-03-21 00:12:56,821 INFO o.s.b.c.l.s.SimpleJobLauncher [main] No TaskExecutor has been set, defaulting to synchronous executor.
+2026-03-21 00:12:56,871 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8181"]
+2026-03-21 00:12:56,890 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port(s): 8181 (http) with context path '/api'
+2026-03-21 00:12:56,899 INFO o.s.b.StartupInfoLogger [main] Started SpringBootDemoApplication in 3.225 seconds (JVM running for 3.615)
+2026-03-21 00:24:34,734 INFO o.s.w.s.FrameworkServlet [http-nio-8181-exec-1] Initializing Servlet 'dispatcherServlet'
+2026-03-21 00:24:34,735 DEBUG o.s.w.s.DispatcherServlet [http-nio-8181-exec-1] Detected StandardServletMultipartResolver
+2026-03-21 00:24:34,735 DEBUG o.s.w.s.DispatcherServlet [http-nio-8181-exec-1] Detected AcceptHeaderLocaleResolver
+2026-03-21 00:24:34,735 DEBUG o.s.w.s.DispatcherServlet [http-nio-8181-exec-1] Detected FixedThemeResolver
+2026-03-21 00:24:34,737 DEBUG o.s.w.s.DispatcherServlet [http-nio-8181-exec-1] Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@6ee1ddcf
+2026-03-21 00:24:34,739 DEBUG o.s.w.s.DispatcherServlet [http-nio-8181-exec-1] Detected org.springframework.web.servlet.support.SessionFlashMapManager@56dde9f7
+2026-03-21 00:24:34,739 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-1] enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-03-21 00:24:34,739 INFO o.s.w.s.FrameworkServlet [http-nio-8181-exec-1] Completed initialization in 4 ms
+2026-03-21 00:24:34,749 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-1] GET "/api/product", parameters={}
+2026-03-21 00:24:34,759 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-1] Mapped to org.example.controller.Controller#getAllProducts()
+2026-03-21 00:24:34,926 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-1] Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:24:34,928 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-1] Writing [[]]
+2026-03-21 00:24:34,945 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-1] Completed 200 OK
+2026-03-21 00:24:35,059 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-2] POST "/api/product/import", parameters={}
+2026-03-21 00:24:35,060 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-2] Mapped to org.example.controller.Controller#importProducts()
+2026-03-21 00:24:35,087 INFO o.s.b.c.l.s.SimpleJobLauncher$1 [http-nio-8181-exec-2] Job: [FlowJob: [name=importProductsJob]] launched with the following parameters: [{startAt=1774023875061}]
+2026-03-21 00:24:35,121 INFO o.s.b.c.j.SimpleStepHandler [http-nio-8181-exec-2] Executing step: [step1]
+2026-03-21 00:24:35,190 INFO o.s.b.c.s.AbstractStep [http-nio-8181-exec-2] Step: [step1] executed in 68ms
+2026-03-21 00:24:35,199 INFO o.s.b.c.l.s.SimpleJobLauncher$1 [http-nio-8181-exec-2] Job: [FlowJob: [name=importProductsJob]] completed with the following parameters: [{startAt=1774023875061}] and the following status: [COMPLETED] in 90ms
+2026-03-21 00:24:35,200 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-2] Using 'text/plain', given [*/*] and supported [text/plain, */*, text/plain, */*, application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:24:35,200 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-2] Writing ["Batch job started successfully"]
+2026-03-21 00:24:35,202 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-2] Completed 200 OK
+2026-03-21 00:24:35,293 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-3] GET "/api/product", parameters={}
+2026-03-21 00:24:35,294 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-3] Mapped to org.example.controller.Controller#getAllProducts()
+2026-03-21 00:24:35,308 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-3] Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:24:35,309 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-3] Writing [[Product(id=1, name=LAPTOP), Product(id=2, name=PHONE), Product(id=3, name=TABLET), Product(id=4, na (truncated)...]
+2026-03-21 00:24:35,339 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-3] Completed 200 OK
+2026-03-21 00:25:01,037 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-6] GET "/api/product", parameters={}
+2026-03-21 00:25:01,038 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-6] Mapped to org.example.controller.Controller#getAllProducts()
+2026-03-21 00:25:01,040 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-6] Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:25:01,041 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-6] Writing [[Product(id=1, name=LAPTOP), Product(id=2, name=PHONE), Product(id=3, name=TABLET), Product(id=4, na (truncated)...]
+2026-03-21 00:25:01,041 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-6] Completed 200 OK
+2026-03-21 00:25:01,232 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-4] POST "/api/product/import", parameters={}
+2026-03-21 00:25:01,233 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-4] Mapped to org.example.controller.Controller#importProducts()
+2026-03-21 00:25:01,240 INFO o.s.b.c.l.s.SimpleJobLauncher$1 [http-nio-8181-exec-4] Job: [FlowJob: [name=importProductsJob]] launched with the following parameters: [{startAt=1774023901233}]
+2026-03-21 00:25:01,247 INFO o.s.b.c.j.SimpleStepHandler [http-nio-8181-exec-4] Executing step: [step1]
+2026-03-21 00:25:01,260 INFO o.s.b.c.s.AbstractStep [http-nio-8181-exec-4] Step: [step1] executed in 13ms
+2026-03-21 00:25:01,266 INFO o.s.b.c.l.s.SimpleJobLauncher$1 [http-nio-8181-exec-4] Job: [FlowJob: [name=importProductsJob]] completed with the following parameters: [{startAt=1774023901233}] and the following status: [COMPLETED] in 24ms
+2026-03-21 00:25:01,267 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-4] Using 'text/plain', given [*/*] and supported [text/plain, */*, text/plain, */*, application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:25:01,267 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-4] Writing ["Batch job started successfully"]
+2026-03-21 00:25:01,268 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-4] Completed 200 OK
+2026-03-21 00:25:01,287 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-7] GET "/api/product", parameters={}
+2026-03-21 00:25:01,288 DEBUG o.s.w.s.h.AbstractHandlerMapping [http-nio-8181-exec-7] Mapped to org.example.controller.Controller#getAllProducts()
+2026-03-21 00:25:01,291 DEBUG o.s.w.s.m.m.a.AbstractMessageConverterMethodProcessor [http-nio-8181-exec-7] Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2026-03-21 00:25:01,291 DEBUG o.s.c.l.LogFormatUtils [http-nio-8181-exec-7] Writing [[Product(id=1, name=LAPTOP), Product(id=2, name=PHONE), Product(id=3, name=TABLET), Product(id=4, na (truncated)...]
+2026-03-21 00:25:01,293 DEBUG o.s.w.s.FrameworkServlet [http-nio-8181-exec-7] Completed 200 OK

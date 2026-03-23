@@ -1,6 +1,7 @@
 package org.example.config;
 
 import org.example.model.Product;
+import org.example.repository.ProductRepository;
 import org.springframework.batch.core.Job;
 import org.springframework.batch.core.Step;
 import org.springframework.batch.core.configuration.annotation.EnableBatchProcessing;
@@ -18,6 +19,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.core.io.ClassPathResource;
+import org.springframework.batch.repeat.RepeatStatus;
 
 import javax.persistence.EntityManagerFactory;
 
@@ -34,11 +36,28 @@ public class BatchConfig {
     @Autowired
     private EntityManagerFactory entityManagerFactory;
 
+    @Autowired
+    private ProductRepository productRepository;
+
     @Bean
     public Job importProductsJob() {
         return jobBuilderFactory.get("importProductsJob")
-                .flow(step1())
+                .start(clearStep())
+                .next(step1())
                 .end()
+                .build();
+    }
+
+    /**
+     * 覆盖/重置策略：每次导入前先清空表，避免重复数据累积。
+     */
+    @Bean
+    public Step clearStep() {
+        return stepBuilderFactory.get("clearStep")
+                .tasklet((contribution, chunkContext) -> {
+                    productRepository.deleteAll();
+                    return RepeatStatus.FINISHED;
+                })
                 .build();
     }
 
