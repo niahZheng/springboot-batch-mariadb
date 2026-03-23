@@ -15,18 +15,18 @@
 
 ```mermaid
 flowchart LR
-  A[HTTP Client] --> B[Controller<br/>POST /api/product/import]
-  B --> C[ProductService<br/>importProducts()]
-  C --> D[JobLauncher<br/>run(importProductsJob)]
-  D --> E[Job<br/>importProductsJob]
-  E --> F[Step<br/>clearStep（deleteAll）]
-  E --> G[Step<br/>step1（chunk(10)）]
-  G --> H[ItemReader<br/>FlatFileItemReader]
-  H --> I[ClassPathResource<br/>products.csv]
-  G --> J[ItemProcessor<br/>name -> UPPERCASE]
-  G --> K[ItemWriter<br/>JpaItemWriter]
-  K --> L[(MariaDB<br/>products 表)]
-  E -.-> M[Spring Batch Metadata<br/>job/step execution 表]
+  A[HTTP Client] --> B[Controller POST /api/product/import]
+  B --> C[ProductService importProducts]
+  C --> D[JobLauncher run importProductsJob]
+  D --> E[Job importProductsJob]
+  E --> F[Step clearStep deleteAll]
+  E --> G[Step step1 chunk 10]
+  G --> H[ItemReader FlatFileItemReader]
+  H --> I[ClassPathResource products.csv]
+  G --> J[ItemProcessor name UPPERCASE]
+  G --> K[ItemWriter JpaItemWriter]
+  K --> L[MariaDB products table]
+  E -.-> M[Spring Batch Metadata job/step execution tables]
 ```
 
 ## 数据流向（从接收命令到执行写库）
@@ -46,15 +46,15 @@ sequenceDiagram
   participant DB as MariaDB
 
   Client->>Controller: POST /api/product/import
-  Controller->>Service: importProducts()
-  Service->>Launcher: run(importProductsJob, jobParameters(startAt=now))
+  Controller->>Service: importProducts
+  Service->>Launcher: run importProductsJob
   Launcher->>Job: start
-  Job->>ClearStep: tasklet deleteAll()
-  Job->>Step1: chunk loop (chunk(10))
-  Step1->>Reader: read CSV lines (skip header)
-  Reader->>Step1: Product{name}
+  Job->>ClearStep: tasklet deleteAll
+  Job->>Step1: chunk loop chunk 10
+  Step1->>Reader: read CSV lines skip header
+  Reader->>Step1: Product from CSV
   Step1->>Processor: process Product
-  Processor->>Step1: Product{name=UPPERCASE}
+  Processor->>Step1: Product name uppercase
   Step1->>Writer: write chunk
   Writer->>DB: insert rows into products
 ```
